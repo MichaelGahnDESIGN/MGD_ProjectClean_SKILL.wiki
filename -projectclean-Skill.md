@@ -1,0 +1,1 @@
+neue höhere Versionsnummer -> testen -> commit -> push -> DOKUMENTATION Ordner die Doku aktualisieren detailliert -> lokales Backup erstellen -> ältere Backups löschen -> Ordner aufräumen und Speicherplatz sparen
