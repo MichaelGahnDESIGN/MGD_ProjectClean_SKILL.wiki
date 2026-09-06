@@ -29,7 +29,7 @@ Alle genannten Muster gehören in `.gitignore`. Technische Absicherung: der Pre-
 > **⚠️ FALLSTRICK** — Der Link zum Pre-Push-Hook oben zeigt in der README
 > und im SKILL.md auf `github.com/MichaelGahnDESIGN/DEV-Skill`, während
 > derselbe Hinweis am Ende der README (Abschnitt „Verwandte MGD Projekte“)
-> auf `github.com/MichaelGahnDESIGN/MGD-DEV-Skill` verweist — zwei
+> auf `github.com/MichaelGahnDESIGN/MGD_DEV_SKILL` verweist — zwei
 > unterschiedliche Adressen für denselben Skill. Prüfe vor der Installation
 > des Hooks, welche Adresse tatsächlich erreichbar ist.
 
